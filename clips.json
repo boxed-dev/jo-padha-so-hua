@@ -1,0 +1,65 @@
+[
+  {
+    "file": "moon_sleep.wav",
+    "scene": "moon_sleep",
+    "speaker": "mukul_hi_suspense",
+    "text": "<neutral>[SNORE] खर्रर्र... खर्रर्र...",
+    "note": "Page 1, चाँद सोने लगा। Moon sleeps. Speaker verified live with the cry gate only. SNORE tag and this rendering are unverified."
+  },
+  {
+    "file": "moon_cry.wav",
+    "scene": "moon_cry",
+    "speaker": "mukul_hi_suspense",
+    "text": "<sad>[CRY] हूँऽऽ... हूँऽऽ...",
+    "note": "Page 1, चाँद रोने लगा। Moon cries. Speaker and sad/CRY tag combination verified live on 25 Dec with bulbul:v4-pro, hi-IN. This exact text still requires listening verification."
+  },
+  {
+    "file": "star_flower.wav",
+    "scene": "star_flower",
+    "speaker": "roopa_hi_companion",
+    "text": "<happy>चाँद! देखो, मैं तुम्हारे लिए फूल लाया हूँ!",
+    "note": "Page 2, तारा फूल लाया। Star speaks in a voice distinct from the moon. Documented speaker, not verified live. Happy emotion rendering is unverified."
+  },
+  {
+    "file": "star_dust.wav",
+    "scene": "star_dust",
+    "speaker": "mukul_hi_suspense",
+    "text": "<neutral>अरे, इतनी धूल! आ... आ... [SNEEZE] आछीं!",
+    "note": "Page 2, तारा धूल लाया। The star brings dust and the moon reacts, so this uses the moon's consistent voice. Speaker verified live with the cry gate only. SNEEZE tag and this rendering are unverified."
+  },
+  {
+    "file": "moon_laugh.wav",
+    "scene": "moon_laugh",
+    "speaker": "mukul_hi_suspense",
+    "text": "<happy>[LAUGH] हा हा हा! कितना मज़ा आया!",
+    "note": "Page 3, चाँद हँसने लगा। Moon laughs as the stars sparkle. Speaker verified live with the cry gate only. Happy and LAUGH tags and this rendering are unverified."
+  },
+  {
+    "file": "moon_dance.wav",
+    "scene": "moon_dance",
+    "speaker": "mukul_hi_suspense",
+    "text": "<happy>आओ तारे, साथ नाचें! छम छम, छम छम!",
+    "note": "Page 3, चाँद नाचने लगा। Moon invites the star to dance. Speaker verified live with the cry gate only. Happy emotion and this rendering are unverified."
+  },
+  {
+    "file": "cover.wav",
+    "scene": "cover",
+    "speaker": "chhavi_hi_kids",
+    "text": "<happy>चाँद का दोस्त। चलो, ज़ोर से पढ़ें! तुम जो पढ़ोगे, वही होगा!",
+    "note": "Cover narrator. Documented speaker, not verified live. Happy emotion and this rendering are unverified."
+  },
+  {
+    "file": "unsure.wav",
+    "scene": "unsure",
+    "speaker": "chhavi_hi_kids",
+    "text": "<neutral>एक बार फिर पढ़ोगे?",
+    "note": "Gentle narrator retry for unknown, ambiguous or incomplete speech. Documented speaker, not verified live. Neutral emotion and this rendering are unverified."
+  },
+  {
+    "file": "end.wav",
+    "scene": "end",
+    "speaker": "chhavi_hi_kids",
+    "text": "<happy>वाह! तुमने कहानी को ज़िंदा कर दिया!",
+    "note": "Completion narrator. Documented speaker, not verified live. Happy emotion and this rendering are unverified."
+  }
+]
