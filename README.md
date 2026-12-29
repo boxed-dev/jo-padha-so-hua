@@ -1,4 +1,31 @@
-# Jo Padha So Hua | जो पढ़ा सो हुआ
+# Jo Padha So Hua
+
+![Jo Padha So Hua storybook page](screenshot.png)
+
+A Hindi storybook where what a child reads aloud happens on the page, mistakes included.
+
+[Live demo](https://boxed-dev.github.io/jo-padha-so-hua/) | [Fallback](https://raw.githack.com/boxed-dev/jo-padha-so-hua/main/index.html)
+
+### Try it in 60 seconds
+
+Read each word aloud, then try the misreading.
+
+| Printed word | Say instead | What happens |
+|---|---|---|
+| sone (sleep) | rone (cry) | The moon cries. |
+| phool (flower) | dhool (dust) | Dust blows in with a sneeze. |
+| hansne (laugh) | naachne (dance) | The moon dances. |
+
+### Sarvam products used
+
+- **Saaras:** Live verbatim speech-to-text. It transcribes what was said without autocorrecting to the printed word.
+- **Bulbul v4 Pro:** 9 pre-rendered reaction clips using `mukul_hi_suspense`. Emotion and sound tags render as sound, not spoken instructions.
+
+**Verified:** Exact transcriptions of synthetic sone and rone clips. Clip test: 12/12. Real child microphone input is untested.
+
+**Bulbul feedback:** [FEEDBACK.md](FEEDBACK.md) | [TTS feedback form](https://tally.so/r/jex4QY)
+
+---
 
 **A Hindi storybook where what a child reads aloud happens. Even the mistakes.**
 
